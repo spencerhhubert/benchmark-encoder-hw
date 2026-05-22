@@ -1,0 +1,10 @@
+[project]
+name = "benchmark-encoder-hw"
+version = "0.1.0"
+description = "Video encoder hardware-accelerator benchmark for the Sorter camera pipeline"
+requires-python = ">=3.11"
+dependencies = [
+    "av>=12",
+    "numpy>=1.26",
+    "opencv-python>=4.10",
+]
